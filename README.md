@@ -43,4 +43,3 @@ This project brings first-aid guides, emergency contacts, nearby-hospital search
 4. Ashwani Singh (B4-03, `2602149`)
 5. Priyanshu Kumar Pushpam (B4-37, `2600695`)
 6. Utkarsh Rai (B4-57, `2602007`)
-7. 
